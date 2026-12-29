@@ -161,6 +161,14 @@ ADAPTER_PATHS=(
   "crates/adapters/kalshi/src/websocket/client.rs"
   "crates/adapters/kalshi/src/websocket/handler.rs"
 
+  # Kite wraps kiteconnect (reqwest/tokio-tungstenite/tokio timers outside DST seams);
+  # only pure mapping, order-translation, commission, and state-reducer modules are gated.
+  "crates/adapters/kite/src/common/commission.rs"
+  "crates/adapters/kite/src/common/convert.rs"
+  "crates/adapters/kite/src/common/orders.rs"
+  "crates/adapters/kite/src/common/symbology.rs"
+  "crates/adapters/kite/src/tracker.rs"
+
   "crates/adapters/okx/src/book/mod.rs"
   "crates/adapters/okx/src/book/recovery.rs"
   "crates/adapters/okx/src/book/sync.rs"

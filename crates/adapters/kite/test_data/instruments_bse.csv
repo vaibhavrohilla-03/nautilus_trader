@@ -1,0 +1,2 @@
+instrument_token,exchange_token,tradingsymbol,name,last_price,expiry,strike,tick_size,lot_size,instrument_type,segment,exchange
+128083204,500325,RELIANCE,RELIANCE INDUSTRIES,1250.0,,0,0.05,1,EQ,BSE,BSE

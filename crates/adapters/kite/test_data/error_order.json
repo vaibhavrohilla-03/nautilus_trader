@@ -1,0 +1,5 @@
+{
+  "status": "error",
+  "message": "Insufficient funds. Required margin is 50000.00 but available margin is 10000.00.",
+  "error_type": "OrderException"
+}
